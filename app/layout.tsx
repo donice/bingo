@@ -1,0 +1,33 @@
+import './globals.css';
+import type { Metadata } from 'next';
+import { Fugaz_One, Inter } from 'next/font/google';
+import { Toaster } from '@/components/ui/sonner';
+
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
+const fugazOne = Fugaz_One({
+  weight: '400',
+  subsets: ['latin'],
+  variable: '--font-fugaz-one',
+});
+
+export const metadata: Metadata = {
+  title: 'Strangers Meet — Human Bingo',
+  description: 'Meet new people and fill your bingo card at the Strangers Meet event.',
+  viewport: 'width=device-width, initial-scale=1, maximum-scale=1',
+  themeColor: '#16a37b',
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="en">
+      <body className={`${inter.className} ${fugazOne.variable}`}>
+        {children}
+        <Toaster position="top-center" richColors />
+      </body>
+    </html>
+  );
+}
