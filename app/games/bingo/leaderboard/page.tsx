@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Camera, Crown, Loader2, Medal, Trophy, Users } from 'lucide-react';
-import { NavBar } from '@/components/nav-bar';
+import { GoBack } from '@/components/go-back';
 import { useParticipant } from '@/hooks/use-participant';
 import { supabase, type Mark, type Participant } from '@/lib/supabase';
 
@@ -95,8 +95,8 @@ export default function LeaderboardPage() {
 
   return (
     <div className="min-h-screen">
-      <NavBar />
       <main className="mx-auto max-w-md px-4 pb-20 pt-6">
+        <GoBack fallback="/games/bingo" />
         <div className="mb-6 text-center">
           <div className="mx-auto mb-2 flex h-11 w-11 items-center justify-center rounded-xl bg-warning/15 text-warning">
             <Trophy className="h-6 w-6" />
@@ -119,7 +119,7 @@ export default function LeaderboardPage() {
               Be the first to join the game!
             </p>
             <Link
-              href="/join"
+              href="/games/bingo/join"
               className="mt-4 inline-flex items-center justify-center rounded-xl bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground"
             >
               Join game

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ArrowRight, Sparkles, Trophy, Users, Zap } from "lucide-react";
-import { NavBar } from "@/components/nav-bar";
+import { GoBack } from "@/components/go-back";
 import { useParticipant } from "@/hooks/use-participant";
 import { useGameState } from "@/hooks/use-game-state";
 import { supabase } from "@/lib/supabase";
@@ -30,15 +30,17 @@ export default function Home() {
   const gameStarted = gameState?.status === "in_progress";
   const gameEnded = gameState?.status === "ended";
 
-  const joinHref = hasCard ? "/card" : "/join";
+  const joinHref = hasCard ? "/games/bingo/card" : "/games/bingo/join";
   const joinLabel = hasCard ? "Go to my card" : "Join game";
 
   return (
     <div className="min-h-screen bg-purple-600/20">
-      <NavBar />
       <main className="mx-auto max-w-md px-4 pb-16">
+        <div className="pt-6">
+          <GoBack />
+        </div>
         {/* Hero */}
-        <section className="pt-10 text-left">
+        <section className="text-left">
           <span className="mb-4 inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-semibold text-black uppercase border-[3px] border-black leading-widest rotate-3">
             Jurassic
           </span>
@@ -86,7 +88,7 @@ export default function Home() {
             {joinLabel}
           </Link>
           <Link
-            href="/leaderboard"
+            href="/games/bingo/leaderboard"
             className="inline-flex items-center justify-center gap-2 rounded-full border-4 border-gray-700 bg-black px-6 py-3.5 text-sm font-bold text-white transition-colors hover:bg-muted"
           >Leaderboard
           </Link>

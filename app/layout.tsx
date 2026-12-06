@@ -2,6 +2,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 import { Fugaz_One, Inter } from 'next/font/google';
 import { Toaster } from '@/components/ui/sonner';
+import { NavBar } from '@/components/nav-bar';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 const fugazOne = Fugaz_One({
@@ -25,6 +26,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${inter.className} ${fugazOne.variable}`}>
+        <NavBar />
         {children}
         <Toaster position="top-center" richColors />
       </body>

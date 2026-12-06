@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { ArrowLeft, Loader2, Users } from 'lucide-react';
 import { toast } from 'sonner';
-import { NavBar } from '@/components/nav-bar';
+import { GoBack } from '@/components/go-back';
 import { useParticipant } from '@/hooks/use-participant';
 import { useGameState } from '@/hooks/use-game-state';
 import { supabase, CELL_KEYS, type Card, type Participant } from '@/lib/supabase';
@@ -79,7 +79,7 @@ export default function JoinPage() {
 
       saveParticipant(participant.id);
       toast.success(`Welcome, ${trimmed}! Here's your card.`);
-      router.push('/card');
+      router.push('/games/bingo/card');
     } catch (err) {
       console.error(err);
       toast.error('Something went wrong joining the game. Please try again.');
@@ -90,19 +90,12 @@ export default function JoinPage() {
 
   return (
     <div className="min-h-screen bg-rose-600/20">
-      <NavBar />
       <main className="mx-auto max-w-md px-4 pb-16 pt-6">
-        <Link
-          href="/"
-          className="mb-4 inline-flex items-center gap-1 text-sm font-medium text-muted-foreground hover:text-foreground"
-        >
-          <ArrowLeft className="h-4 w-4" />
-          Back
-        </Link>
+        <GoBack label="Back" fallback="/games/bingo" />
 
         <div className="rounded-2xl border border-border bg-zinc-900 p-6 shadow-sm">
           <div className="mb-6 text-center">
-            <h1 className="text-2xl font-bold">Join the game</h1>
+            <h1 className="text-2xl font-bold text-white">Join the game</h1>
             <p className="mt-1 text-sm text-muted-foreground">
               Enter your name to get your unique bingo card.
             </p>
@@ -124,10 +117,10 @@ export default function JoinPage() {
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   maxLength={30}
-                  placeholder="Enter name"
+                  placeholder="Enter username"
                   autoFocus
                   disabled={submitting}
-                  className="text-4xl text-center font-bold w-full rounded-xl border border-zinc-800 bg-zinc-800 px-4 py-3  outline-none ring-ring transition focus:ring-2 disabled:opacity-50"
+                  className="text-3xl text-center font-bold w-full rounded-xl border text-white border-zinc-800 bg-zinc-800 px-4 py-3  outline-none ring-rose-600 transition focus:ring-2 disabled:opacity-50"
                 />
               </div>
 
@@ -140,7 +133,7 @@ export default function JoinPage() {
               <button
                 type="submit"
                 disabled={submitting}
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-rose-600 px-6 py-3.5 text-base font-semibold text-primary-foreground shadow-md transition-transform active:scale-[0.98]"
+                className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-rose-600 px-6 py-3.5 text-base font-semibold text-primary-foreground shadow-md transition-transform active:scale-[0.98]"
           >
                 {submitting ? (
                   <>

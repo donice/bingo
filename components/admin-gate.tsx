@@ -1,9 +1,9 @@
 'use client';
 
 import { useState } from 'react';
-import Link from 'next/link';
-import { ArrowLeft, Lock, Loader2 } from 'lucide-react';
+import { Lock, Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
+import { GoBack } from '@/components/go-back';
 import { useAdminAuth } from '@/hooks/use-admin-auth';
 
 export default function AdminGate() {
@@ -26,13 +26,7 @@ export default function AdminGate() {
   return (
     <div className="min-h-screen">
       <main className="mx-auto max-w-md px-4 pb-16 pt-10">
-        <Link
-          href="/"
-          className="mb-4 inline-flex items-center gap-1 text-sm font-medium text-muted-foreground hover:text-foreground"
-        >
-          <ArrowLeft className="h-4 w-4" />
-          Back home
-        </Link>
+        <GoBack label="Back home" fallback="/games" />
 
         <div className="rounded-2xl border border-border bg-card p-6 shadow-sm">
           <div className="mb-6 text-center">

@@ -14,7 +14,7 @@ import {
   Trophy,
 } from 'lucide-react';
 import { toast } from 'sonner';
-import { NavBar } from '@/components/nav-bar';
+import { GoBack } from '@/components/go-back';
 import { useParticipant } from '@/hooks/use-participant';
 import { useGameState } from '@/hooks/use-game-state';
 import {
@@ -319,7 +319,6 @@ export default function CardPage() {
   if (!ready || loading) {
     return (
       <div className="min-h-screen">
-        <NavBar />
         <div className="flex min-h-[60vh] items-center justify-center">
           <Loader2 className="h-8 w-8 animate-spin text-primary" />
         </div>
@@ -330,7 +329,6 @@ export default function CardPage() {
   if (loadError) {
     return (
       <div className="min-h-screen">
-        <NavBar />
         <main className="mx-auto max-w-md px-4 pt-10 text-center">
           <div className="rounded-2xl border border-border bg-card p-8">
             <AlertCircle className="mx-auto mb-2 h-8 w-8 text-destructive" />
@@ -354,7 +352,6 @@ export default function CardPage() {
   if (!participantId || !participant || !card) {
     return (
       <div className="min-h-screen">
-        <NavBar />
         <main className="mx-auto max-w-md px-4 pt-10 text-center">
           <div className="rounded-2xl border border-border bg-card p-8">
             <p className="text-base font-semibold">You haven&apos;t joined yet</p>
@@ -362,7 +359,7 @@ export default function CardPage() {
               Join the game to get your own bingo card.
             </p>
             <Link
-              href="/join"
+              href="/games/bingo/join"
               className="mt-4 inline-flex items-center justify-center rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground"
             >
               Join game
@@ -388,14 +385,8 @@ export default function CardPage() {
 
   return (
     <div className="min-h-screen bg-purple-600/20">
-      <NavBar />
       <main className="mx-auto max-w-md px-4 pb-20 pt-4">
-        <Link
-          href="/"
-          className="mb-3 inline-flex items-center gap-1 text-sm font-medium text-muted-foreground hover:text-foreground"
-        >
-          <ArrowLeft className="h-4 w-4" />
-        </Link>
+        <GoBack label="" fallback="/games/bingo" className="mb-3" />
 
         {/* Header */}
         <div className="mb-3 flex items-center justify-between">
@@ -406,7 +397,7 @@ export default function CardPage() {
             <h1 className="text-4xl font-bold">{participant.name}</h1>
           </div>
           <Link
-            href="/leaderboard"
+            href="/games/bingo/leaderboard"
             className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-2 text-xs font-bold text-foreground hover:bg-secondary border-4 border-black"
           >
             <Trophy className="h-4 w-4" />
