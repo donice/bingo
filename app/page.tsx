@@ -15,7 +15,7 @@ export default function GamesPage() {
     <div className="min-h-screen bg-purple-600/20">
       <main className="mx-auto max-w-md px-4 pb-16 pt-6">
         <GoBack fallback="/" />
-        <h1 className="text-4xl font-extrabold tracking-normal sm:text-5xl text-purple-950/110">
+        <h1 className="text-4xl font-extrabold tracking-normal sm:text-5xl text-purple-950">
           Hello
         </h1>
         <p className="mt-2 text-sm font-medium text-muted-foreground">

@@ -44,7 +44,7 @@ export default function Home() {
           <span className="mb-4 inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-semibold text-black uppercase border-[3px] border-black leading-widest rotate-3">
             Jurassic
           </span>
-          <h1 className="text-4xl font-extrabold tracking-normal sm:text-5xl text-purple-950/110">
+          <h1 className="text-4xl font-extrabold tracking-normal sm:text-5xl text-purple-950">
             Meet new people, complete challenges, and shout BINGO!
           </h1>
 

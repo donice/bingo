@@ -14,7 +14,11 @@ const fugazOne = Fugaz_One({
 export const metadata: Metadata = {
   title: 'Strangers Meet — Human Bingo',
   description: 'Meet new people and fill your bingo card at the Strangers Meet event.',
-  viewport: 'width=device-width, initial-scale=1, maximum-scale=1',
+};
+
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
   themeColor: '#16a37b',
 };
 
