@@ -11,7 +11,7 @@ type GoBackProps = {
 };
 
 export function GoBack({
-  fallback = '/games',
+  fallback = '/',
   label = 'Go back',
   className,
 }: GoBackProps) {

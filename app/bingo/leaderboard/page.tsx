@@ -96,7 +96,7 @@ export default function LeaderboardPage() {
   return (
     <div className="min-h-screen">
       <main className="mx-auto max-w-md px-4 pb-20 pt-6">
-        <GoBack fallback="/games/bingo" />
+        <GoBack fallback="/bingo" />
         <div className="mb-6 text-center">
           <div className="mx-auto mb-2 flex h-11 w-11 items-center justify-center rounded-xl bg-warning/15 text-warning">
             <Trophy className="h-6 w-6" />
@@ -119,7 +119,7 @@ export default function LeaderboardPage() {
               Be the first to join the game!
             </p>
             <Link
-              href="/games/bingo/join"
+              href="/bingo/join"
               className="mt-4 inline-flex items-center justify-center rounded-xl bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground"
             >
               Join game

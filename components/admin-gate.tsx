@@ -26,7 +26,7 @@ export default function AdminGate() {
   return (
     <div className="min-h-screen">
       <main className="mx-auto max-w-md px-4 pb-16 pt-10">
-        <GoBack label="Back home" fallback="/games" />
+        <GoBack label="Back home" fallback="/" />
 
         <div className="rounded-2xl border border-border bg-card p-6 shadow-sm">
           <div className="mb-6 text-center">

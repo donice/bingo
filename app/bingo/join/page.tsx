@@ -79,7 +79,7 @@ export default function JoinPage() {
 
       saveParticipant(participant.id);
       toast.success(`Welcome, ${trimmed}! Here's your card.`);
-      router.push('/games/bingo/card');
+      router.push('/bingo/card');
     } catch (err) {
       console.error(err);
       toast.error('Something went wrong joining the game. Please try again.');
@@ -91,7 +91,7 @@ export default function JoinPage() {
   return (
     <div className="min-h-screen bg-rose-600/20">
       <main className="mx-auto max-w-md px-4 pb-16 pt-6">
-        <GoBack label="Back" fallback="/games/bingo" />
+        <GoBack label="Back" fallback="/bingo" />
 
         <div className="rounded-2xl border border-border bg-zinc-900 p-6 shadow-sm">
           <div className="mb-6 text-center">

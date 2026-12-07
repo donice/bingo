@@ -30,7 +30,7 @@ export default function Home() {
   const gameStarted = gameState?.status === "in_progress";
   const gameEnded = gameState?.status === "ended";
 
-  const joinHref = hasCard ? "/games/bingo/card" : "/games/bingo/join";
+  const joinHref = hasCard ? "/bingo/card" : "/bingo/join";
   const joinLabel = hasCard ? "Go to my card" : "Join game";
 
   return (
@@ -88,7 +88,7 @@ export default function Home() {
             {joinLabel}
           </Link>
           <Link
-            href="/games/bingo/leaderboard"
+            href="/bingo/leaderboard"
             className="inline-flex items-center justify-center gap-2 rounded-full border-4 border-gray-700 bg-black px-6 py-3.5 text-sm font-bold text-white transition-colors hover:bg-muted"
           >Leaderboard
           </Link>

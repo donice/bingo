@@ -358,7 +358,7 @@ export default function CardPage() {
               Join the game to get your own bingo card.
             </p>
             <Link
-              href="/games/bingo/join"
+              href="/bingo/join"
               className="mt-4 inline-flex items-center justify-center rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground"
             >
               Join game
@@ -385,7 +385,7 @@ export default function CardPage() {
   return (
     <div className="min-h-screen bg-purple-600/20">
       <main className="mx-auto max-w-md px-4 pb-20 pt-4">
-        <GoBack label="" fallback="/games/bingo" className="mb-3" />
+        <GoBack label="" fallback="/bingo" className="mb-3" />
 
         {/* Header */}
         <div className="mb-3 flex items-center justify-between">
@@ -396,7 +396,7 @@ export default function CardPage() {
             <h1 className="text-4xl font-bold">{participant.name}</h1>
           </div>
           <Link
-            href="/games/bingo/leaderboard"
+            href="/bingo/leaderboard"
             className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-2 text-xs font-bold text-foreground hover:bg-secondary border-4 border-black"
           >
             <Trophy className="h-4 w-4" />
