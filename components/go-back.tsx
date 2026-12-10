@@ -1,24 +1,28 @@
-'use client';
+"use client";
 
-import { useRouter } from 'next/navigation';
-import { ArrowLeft } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { useRouter } from "next/navigation";
+import { ArrowLeft } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 type GoBackProps = {
   fallback?: string;
   label?: string;
   className?: string;
+  directLink?: string;
 };
 
 export function GoBack({
-  fallback = '/',
-  label = 'Go back',
+  fallback = "/",
+  label = "Go back",
   className,
+  directLink,
 }: GoBackProps) {
   const router = useRouter();
 
   function handleClick() {
-    if (window.history.length > 1) {
+    if (directLink) {
+      router.push(directLink);
+    } else if (window.history.length > 1) {
       router.back();
     } else {
       router.push(fallback);
@@ -30,7 +34,7 @@ export function GoBack({
       type="button"
       onClick={handleClick}
       className={cn(
-        'mb-4 inline-flex items-center gap-1 text-sm font-medium text-muted-foreground hover:text-foreground',
+        "mb-4 inline-flex items-center gap-1 text-sm font-medium text-muted-foreground hover:text-foreground",
         className,
       )}
     >

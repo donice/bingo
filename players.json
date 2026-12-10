@@ -1,0 +1,266 @@
+{
+  "event": "JURASSIC",
+  "total_unique_people": 15,
+  "total_ticket_records": 17,
+  "attendees": [
+    {
+      "name": "Chinenye Nwekemba",
+      "phone": "+234 810 723 2508",
+      "email": "doniceubaru1@gmail.com",
+      "tickets": [
+        {
+          "code": "ILZXUV",
+          "path": "/games?code=ILZXUV",
+          "date": "2026-12-06",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Odiba Kelechi",
+      "phone": "+234 0813 409 4797",
+      "email": "doniceubaru1@gmail.com",
+      "tickets": [
+        {
+          "code": "ILZXUJ",
+          "path": "/games?code=ILZXUJ",
+          "date": "2026-12-06",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Priscus Eniolorunda",
+      "phone": "+234 805 379 5657",
+      "email": "usangachinaza9@gmail.com",
+      "tickets": [
+        {
+          "code": "ILZXUS",
+          "path": "/games?code=ILZXUS",
+          "date": "2026-12-06",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Eniola F.o",
+      "phone": "+234 807 484 4053",
+      "email": "femenaeniola@gmail.com",
+      "tickets": [
+        {
+          "code": "DOPHDL",
+          "path": "/games?code=DOPHDL",
+          "date": "2026-12-06",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Prosper Igho",
+      "phone": "+234 701 779 3636",
+      "email": "prosperigho89@gmail.com",
+      "tickets": [
+        {
+          "code": "KNJV8I",
+          "path": "/games?code=KNJV8I",
+          "date": "2026-12-05",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Ikpen Precious",
+      "phone": "+234 811 730 6166",
+      "email": "ikpenprecious@gmail.com",
+      "tickets": [
+        {
+          "code": "LZ23A6",
+          "path": "/games?code=LZ23A6",
+          "date": "2026-12-04",
+          "quantity": 1,
+          "status": "RSVP"
+        },
+        {
+          "code": "VBDBTH",
+          "path": "/games?code=VBDBTH",
+          "date": "2026-12-04",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Idris Abdullateef",
+      "phone": "+234 903 529 1787",
+      "email": "alabialade@gmail.com",
+      "tickets": [
+        {
+          "code": "LUECE9",
+          "path": "/games?code=LUECE9",
+          "date": "2026-12-04",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Chinaza Usanga",
+      "phone": "+234 701 230 8945",
+      "email": "usangachinaza9@gmail.com",
+      "tickets": [
+        {
+          "code": "F0SH9S",
+          "path": "/games?code=F0SH9S",
+          "date": "2026-12-04",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Michael Iyen",
+      "phone": "+234 913 118 0238",
+      "email": "scarnubis0@gmail.com",
+      "tickets": [
+        {
+          "code": "6TRL1K",
+          "path": "/games?code=6TRL1K",
+          "date": "2026-12-04",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Al-ameen",
+      "phone": "+234 816 020 9505",
+      "email": "bakarealameen132@gmail.com",
+      "tickets": [
+        {
+          "code": "IHEAVF",
+          "path": "/games?code=IHEAVF",
+          "date": "2026-12-04",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Misturah",
+      "phone": "+234 816 020 9505",
+      "email": "bakarealameen132@gmail.com",
+      "tickets": [
+        {
+          "code": "TCGPTY",
+          "path": "/games?code=TCGPTY",
+          "date": "2026-12-04",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Ejikeme Charles",
+      "phone": "+234 814 262 3896",
+      "email": "charlesejikeme@outlook.com",
+      "tickets": [
+        {
+          "code": "KXUKX7",
+          "path": "/games?code=KXUKX7",
+          "date": "2026-12-04",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Samuel Amagbakhen",
+      "phone": "+234 906 014 9703",
+      "email": "amagbakhensamuel@gmail.com",
+      "tickets": [
+        {
+          "code": "NJXXYK",
+          "path": "/games?code=NJXXYK",
+          "date": "2026-11-30",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Okolie Samuel",
+      "phone": "+234 982 572 8805",
+      "email": "uche7877@gmail.com",
+      "tickets": [
+        {
+          "code": "OLGRSK",
+          "path": "/games?code=OLGRSK",
+          "date": "2026-11-30",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Godson Ebenuwa",
+      "phone": "+234 814 456 9135",
+      "email": "godsonic15@yahoo.com",
+      "tickets": [
+        {
+          "code": "W1HRRF",
+          "path": "/games?code=W1HRRF",
+          "date": "2026-11-28",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Swiss",
+      "phone": "+234 903 122 9810",
+      "email": "swisspablo7@gmail.com",
+      "tickets": [
+        {
+          "code": "FDB8SQ",
+          "path": "/games?code=FDB8SQ",
+          "date": "2026-11-25",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Precious Omokhuale",
+      "phone": "+234 802 716 5420",
+      "email": "preciouscypher@gmail.com",
+      "tickets": [
+        {
+          "code": "V51GCI",
+          "path": "/games?code=V51GCI",
+          "date": "2026-11-20",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    },
+    {
+      "name": "Kanma Chizea",
+      "phone": "+234 816 765 0964",
+      "email": "hchizea@gmail.com",
+      "tickets": [
+        {
+          "code": "ZBWKX2",
+          "path": "/games?code=ZBWKX2",
+          "date": "2026-11-03",
+          "quantity": 1,
+          "status": "RSVP"
+        }
+      ]
+    }
+  ]
+}

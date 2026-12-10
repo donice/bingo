@@ -2,12 +2,10 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ArrowRight, Sparkles, Trophy, Users, Zap } from "lucide-react";
 import { GoBack } from "@/components/go-back";
 import { useParticipant } from "@/hooks/use-participant";
 import { useGameState } from "@/hooks/use-game-state";
 import { supabase } from "@/lib/supabase";
-import Image from "next/image";
 
 export default function Home() {
   const { participantId, ready } = useParticipant();
@@ -48,17 +46,7 @@ export default function Home() {
             Meet new people, complete challenges, and shout BINGO!
           </h1>
 
-          <div className="mt-4 drop-shadow-2xl">
-            <Image
-              src={
-                "https://ejjaovwzmilwwylnfmqt.supabase.co/storage/v1/object/public/bingo-photos/8482103c-b40f-4bda-911b-81b21d4669e1/posterBingo.png"
-              }
-              alt={""}
-              className="w-full h-auto"
-              width={100}
-              height={100}
-            />
-          </div>
+
         </section>
 
         {ready && !loading && (
