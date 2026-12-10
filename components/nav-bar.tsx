@@ -6,7 +6,7 @@ import Logo from "@/assets/logo.svg"
 
 export function NavBar() {
   return (
-    <header className="sticky top-0 z-40 border-b border-border/60 bg-black backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-border/60 bg-black backdrop-blur-md print:hidden">
       <div className="mx-auto flex py-4 max-w-md items-center justify-between px-4">
         <Link href="/" className="flex items-center gap-2">
           <Image src={Logo} alt={'logo'} width={48}/>

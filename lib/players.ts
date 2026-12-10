@@ -37,3 +37,27 @@ export function findPlayerByCode(code: string): Player | null {
   if (!key) return null;
   return playersByCode.get(key) ?? null;
 }
+
+export type QrEntry = {
+  name: string;
+  code: string;
+  path: string;
+};
+
+export const eventName: string = players.event;
+
+export const qrEntries: QrEntry[] = players.attendees.flatMap((attendee) =>
+  attendee.tickets.map((ticket) => ({
+    name: attendee.name,
+    code: ticket.code,
+    path: ticket.path,
+  })),
+);
+
+export function chunk<T>(items: T[], size: number): T[][] {
+  const pages: T[][] = [];
+  for (let i = 0; i < items.length; i += size) {
+    pages.push(items.slice(i, i + size));
+  }
+  return pages;
+}

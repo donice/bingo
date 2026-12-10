@@ -101,3 +101,30 @@
   animation: confetti-fall 3s linear forwards;
   z-index: 100;
 }
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .qr-sheet {
+    box-shadow: none !important;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .qr-page:last-child .qr-sheet {
+    break-after: auto;
+    page-break-after: auto;
+  }
+}
